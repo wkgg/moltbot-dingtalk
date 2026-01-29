@@ -1,0 +1,57 @@
+{
+  "name": "moltbot-dingtalk",
+  "version": "0.0.1",
+  "type": "module",
+  "description": "Moltbot DingTalk channel plugin - Stream mode (WebSocket), no public domain required",
+  "license": "MIT",
+  "author": "wkgg",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/wkgg/moltbot-dingtalk.git"
+  },
+  "keywords": [
+    "moltbot",
+    "dingtalk",
+    "dingding",
+    "chatbot",
+    "ai",
+    "claude"
+  ],
+  "files": [
+    "src",
+    "index.ts",
+    "moltbot.plugin.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "moltbot": {
+    "extensions": [
+      "./index.ts"
+    ],
+    "channel": {
+      "id": "dingtalk",
+      "label": "DingTalk",
+      "selectionLabel": "DingTalk (钉钉)",
+      "detailLabel": "DingTalk",
+      "docsPath": "/channels/dingtalk",
+      "docsLabel": "dingtalk",
+      "blurb": "DingTalk enterprise robot via Stream mode.",
+      "aliases": [
+        "dingding",
+        "ding"
+      ],
+      "order": 56
+    },
+    "install": {
+      "npmSpec": "moltbot-dingtalk",
+      "localPath": "extensions/dingtalk",
+      "defaultChoice": "npm"
+    }
+  },
+  "dependencies": {
+    "dingtalk-stream": "^2.1.4"
+  },
+  "peerDependencies": {
+    "moltbot": ">=2026.1.26"
+  }
+}
